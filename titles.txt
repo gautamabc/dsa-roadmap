@@ -1,0 +1,70 @@
+Java + DSA + Interview Preparation Course | Kunal Kushwaha | 69 videos | 79.6 h
+1 | 16:20 | Best Data Structures & Algorithms (DSA) Course - Clear Any FAANG Interview!
+2 | 11:15 | Java vs C++ for Data Structures & Algorithms
+3 | 15:44 | How I Cleared My Google Interviews - Use LeetCode Effectively!
+4 | 1:12:40 | Complete Git and GitHub Tutorial
+5 | 39:02 | Introduction to Programming - Types of Languages, Memory Management
+6 | 27:02 | Flow of Program - Flowcharts & Pseudocode
+7 | 28:26 | Introduction to Java - Architecture & Installation
+8 | 1:32:23 | First Java Program - Input/Output, Debugging and Datatypes
+9 | 1:02:35 | Conditionals and Loops + Calculator Program
+10 | 26:11 | Switch Statements + Nested Case in Java
+11 | 1:30:31 | Functions / Methods in Java
+12 | 1:45:53 | Introduction to Arrays and ArrayList in Java
+13 | 1:15:44 | Linear Search Algorithm - Theory + Code + Questions
+14 | 58:16 | Binary Search Algorithm - Theory + Code
+15 | 4:01:46 | Binary Search Interview Questions - Google, Facebook, Amazon
+16 | 58:57 | Binary Search in 2D Arrays
+17 | 46:37 | Bubble Sort Algorithm - Theory + Code
+18 | 18:49 | Selection Sort Algorithm - Theory + Code
+19 | 30:40 | Insertion Sort Algorithm - Theory + Code
+20 | 1:35:32 | Cycle Sort - Amazon, Google, Microsoft Interview Questions
+21 | 1:27:29 | Strings and StringBuilder in Java
+22 | 57:20 | Solve Any Pattern Question With This Trick!
+23 | 1:55:49 | Introduction to Recursion - Learn In The Best Way
+24 | 2:28:24 | Time and Space Complexity COMPLETE Tutorial - What is Big O?
+25 | 2:17:09 | Bitwise Operators + Number Systems - Maths for DSA
+26 | 1:54:54 | Maths for Data Structures & Algorithms
+27 | 1:13:22 | Recursion - Level 1 Questions (Theory + Code + Tips)
+28 | 1:18:48 | Recursion - Array Questions (Theory + Code + Tips)
+29 | 34:35 | Recursion - Pattern Questions + Bubble Sort + Selection Sort
+30 | 49:47 | Merge Sort Using Recursion (Theory + Complexity + Code)
+31 | 42:14 | Quick Sort Using Recursion (Theory + Complexity + Code)
+32 | 1:23:56 | Recursion Subset, Subsequence, String Questions
+33 | 25:22 | Recursion - Permutations (Theory + Code + Tips)
+34 | 38:36 | Recursion Google, Amazon Questions: Dice Throw & Letter Combinations of a Phone Number
+35 | 1:28:10 | Backtracking Introduction + Maze Problems - Theory + Code + Tips
+36 | 1:19:26 | N-Queens, N-Knights, Sudoku Solver (LeetCode) - Backtracking Questions
+37 | 1:42:27 | OOP 1 | Introduction & Concepts - Classes, Objects, Constructors, Keywords
+38 | 1:19:13 | OOP 2 | Packages, Static, Singleton Class, In-built Methods
+39 | 2:12:51 | OOP 3 | Principles - Inheritance, Polymorphism, Encapsulation, Abstraction
+40 | 50:45 | OOP 4 | Access Control, In-built Packages, Object Class
+41 | 1:10:42 | OOP 5 | Abstract Classes, Interfaces, Annotations
+42 | 1:31:53 | OOP 6 | Generics, Custom ArrayList, Lambda Expressions, Exception Handling, Object Cloning
+43 | 26:40 | OOP 7 | Collections Framework, Vector Class, Enums in Java
+44 | 1:55:57 | Linked List Tutorial - Singly + Doubly + Circular (Theory + Code + Implementation)
+45 | 3:08:11 | Linked List Interview Questions - Google, Facebook, Amazon, Microsoft
+46 | 1:30:47 | Stacks and Queues Complete Tutorial - Theory + Implementation + Types (Dynamic, Circular)
+47 | 2:24:21 | Stacks and Queues Interview Questions - Google, Facebook, Amazon, Microsoft
+48 | 17:16 | Tic Tac Toe Java Game in Under 15 Minutes
+49 | 2:52:43 | Binary Trees Tutorial - Introduction + Traversals + Code | Binary Search Trees (BST)
+50 | 1:06:14 | AVL Trees Tutorial | Self Balancing Binary Search Trees
+51 | 1:13:23 | Segment Trees Tutorial | Range Queries | Interview Questions
+52 | 36:21 | StringBuffer in Java | Data Formatting | Working With Large Data
+53 | 34:57 | BigInteger & BigDecimal - Handling Large Numbers in Java
+54 | 1:01:04 | File Handling in Java Complete Course
+55 | 5:01:51 | Binary Tree Questions for Technical Interviews - Google, Facebook, Amazon, Microsoft
+56 | 1:11:07 | Introduction to Heap Data Structure + Priority Queue + Heapsort Tutorial
+57 | 1:39:46 | Introduction to HashMap & HashTable in Java
+58 | 24:01 | Karp-Rabin String Matching Algorithm | Substring Search Pattern
+59 | 20:44 | Count Sort Algorithm - Theory + Code
+60 | 31:22 | Radix Sort Algorithm - Theory + Code
+61 | 49:26 | Huffman Coding Greedy Algorithm | Text Compression
+62 | 39:17 | Easily Solve Range Query Interview Problems with Square Root Decomposition/Mo's Algorithm
+63 | 28:12 | Binary Tree from Preorder & Inorder Traversal - Advance Tree Questions
+64 | 22:29 | Vertical Order Traversal of a Binary Tree - Google Interview Question
+65 | 17:45 | Word Ladder - LeetCode Hard - Google Phone Screen Interview Question
+66 | 8:38 | Two Sum IV - Google, Amazon, Facebook Interview Question
+67 | 14:22 | Kth Smallest Element in a BST - Google, Amazon, Facebook Interview Question
+68 | 10:36 | Convert Binary Tree to Doubly Linked List - FAANG Interview Question
+69 | 10:32 | Correct Binary Tree That Has Two Nodes Swapped - FAANG Interview Question

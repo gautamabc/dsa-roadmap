@@ -1,0 +1,1099 @@
+{
+  "phases": [
+    {
+      "name": "Orientation, Git & Programming Foundations",
+      "goal": "Understand how memory, flowcharts, and Git work before writing Java code",
+      "from": 1,
+      "to": 6
+    },
+    {
+      "name": "Java Fundamentals & Methods",
+      "goal": "Write clean Java programs using control flow, loops, switch statements, and functions",
+      "from": 7,
+      "to": 11
+    },
+    {
+      "name": "Arrays, Linear & Binary Search",
+      "goal": "Master 1D/2D arrays, ArrayLists, and solve classic & interview Binary Search problems",
+      "from": 12,
+      "to": 16
+    },
+    {
+      "name": "Sorting Algorithms, Strings & Pattern Logic",
+      "goal": "Implement O(N^2) and O(N) Cycle Sort algorithms, manipulate StringBuilder, and crack any pattern",
+      "from": 17,
+      "to": 22
+    },
+    {
+      "name": "Complexity Analysis, Maths & Recursion Intro",
+      "goal": "Analyze Big-O time/space complexity and solve DSA problems using bitwise and number theory",
+      "from": 23,
+      "to": 26
+    },
+    {
+      "name": "Recursion & Backtracking",
+      "goal": "Think recursively across arrays, sorting, subsets, permutations, and backtracking grids",
+      "from": 27,
+      "to": 36
+    },
+    {
+      "name": "Object-Oriented Programming & Collections",
+      "goal": "Design modular Java systems with classes, inheritance, interfaces, generics, lambdas, and collections",
+      "from": 37,
+      "to": 43
+    },
+    {
+      "name": "Linked Lists, Stacks & Queues",
+      "goal": "Build Linked Lists, Stacks, and Queues from scratch and solve FAANG pointer/monotonic-stack questions",
+      "from": 44,
+      "to": 48
+    },
+    {
+      "name": "Trees, BSTs & Segment Trees",
+      "goal": "Implement Binary Trees, BSTs, self-balancing AVL trees, Segment Trees, and ace tree interviews",
+      "videos": [49, 50, 51, 55]
+    },
+    {
+      "name": "Java Core Utilities & File I/O",
+      "goal": "Handle large text/numbers with StringBuffer and BigInteger/BigDecimal, and read/write files safely",
+      "from": 52,
+      "to": 54
+    },
+    {
+      "name": "Heaps, Hashing & Advanced Algorithms",
+      "goal": "Implement Heaps, HashMaps, linear-time sorts, string matching, Huffman coding, and Sqrt Decomposition",
+      "from": 56,
+      "to": 62
+    },
+    {
+      "name": "FAANG Tree & Graph-BFS Interview Problems",
+      "goal": "Solve advanced tree reconstruction, traversal, BST recovery, and BFS shortest-path problems",
+      "from": 63,
+      "to": 69
+    }
+  ],
+  "questions": {
+    "1": [
+      {
+        "title": "Design Your DSA Study Rulebook",
+        "difficulty": "Concept",
+        "prompt": "Write down the 4 steps you will follow before looking at a solution: (1) understand constraints, (2) dry run on 2 edge cases, (3) brute force complexity, (4) optimize.",
+        "hint": "Keep a single notebook or GitHub repo for dry runs and patterns rather than copying code."
+      },
+      {
+        "title": "Recognize Pattern vs Memorizing",
+        "difficulty": "Concept",
+        "prompt": "Pick any two problem types (e.g., finding a target in sorted data vs finding duplicates in 1..N) and note why identifying the underlying pattern matters more than memorizing code.",
+        "hint": "Sorted search -> Binary Search; range 1..N -> Cycle Sort."
+      }
+    ],
+    "2": [
+      {
+        "title": "Java Pass-by-Value vs C++ References",
+        "difficulty": "Concept",
+        "prompt": "Explain why swapping two `int` variables inside a Java method does not change the caller's variables, whereas modifying `arr[0]` inside a method does.",
+        "hint": "Java always passes copies of values: for primitives it copies the value; for objects/arrays it copies the reference pointing to the same heap object."
+      },
+      {
+        "title": "Standard Library Tradeoff Check",
+        "difficulty": "Concept",
+        "prompt": "Map these C++ STL types to their Java Collections equivalents: `vector`, `unordered_map`, `priority_queue`, `stack`, `deque`.",
+        "hint": "ArrayList, HashMap, PriorityQueue, ArrayDeque / Stack, ArrayDeque."
+      }
+    ],
+    "3": [
+      {
+        "title": "Apply the 45-Minute LeetCode Loop",
+        "difficulty": "Concept",
+        "prompt": "Take one simple array problem (e.g., Two Sum). Time-box 15 min for brute force, 15 min for optimization, and write 3 edge cases (empty/min size, negative numbers, duplicates) before coding.",
+        "hint": "If stuck after 25–30 minutes, read only the hint/intuition, implement it yourself, and revisit it 3 days later."
+      },
+      {
+        "title": "Complexity First Habit",
+        "difficulty": "Concept",
+        "prompt": "Given constraint `N <= 10^5` and time limit 1 second (~10^8 operations), decide which time complexities pass (`O(N^2)`, `O(N log N)`, `O(N)`) and why.",
+        "hint": "For N = 10^5, N^2 = 10^10 (TLE), while N log N (~1.7 * 10^6) and N pass easily."
+      }
+    ],
+    "4": [
+      {
+        "title": "Git Branch, Commit & Merge Workflow",
+        "difficulty": "Easy",
+        "prompt": "Create a local repo `dsa-practice`, make an initial commit on `main`, create a branch `feature-arrays`, add a file, commit it, and merge it back into `main`.",
+        "hint": "Use `git init`, `git checkout -b feature-arrays`, `git add .`, `git commit -m ...`, `git checkout main`, `git merge feature-arrays`."
+      },
+      {
+        "title": "Simulate and Resolve a Merge Conflict",
+        "difficulty": "Medium",
+        "prompt": "Edit line 1 of `notes.txt` differently on two branches (`main` and `branch-a`), merge `branch-a` into `main`, resolve the conflict markers (`<<<<<<<`, `=======`, `>>>>>>>`), and complete the merge commit.",
+        "hint": "After editing the conflicted file to keep what you want, run `git add notes.txt` and `git commit`."
+      }
+    ],
+    "5": [
+      {
+        "title": "Stack vs Heap Memory Trace",
+        "difficulty": "Concept",
+        "prompt": "Trace what lives in Stack memory vs Heap memory for: `int x = 10; int[] a = {1, 2, 3}; int[] b = a; b[0] = 99;` — what is `a[0]` at the end?",
+        "hint": "Reference variables `a` and `b` are on the stack pointing to the same array object in the heap, so `a[0]` becomes 99."
+      },
+      {
+        "title": "Static vs Dynamic Typing & Compilation",
+        "difficulty": "Concept",
+        "prompt": "Compare static vs dynamic typing and compiled vs interpreted execution, explaining where Java sits (hybrid bytecode + JIT).",
+        "hint": "Java is statically typed; `javac` compiles `.java` into `.class` bytecode, which the JVM interprets/JIT-compiles."
+      }
+    ],
+    "6": [
+      {
+        "title": "Leap Year & Multiplication Table Pseudocode",
+        "difficulty": "Easy",
+        "prompt": "Write a flowchart and pseudocode to: (1) check if a year is a leap year, and (2) print the multiplication table of any input number `n`.",
+        "hint": "Leap year rule: divisible by 400, OR (divisible by 4 AND not divisible by 100)."
+      },
+      {
+        "title": "HCF (GCD) and LCM of Two Numbers",
+        "difficulty": "Easy",
+        "prompt": "Write pseudocode that takes two numbers `a` and `b` and computes both their HCF and LCM.",
+        "hint": "Use repeated division/subtraction for HCF, then `LCM = (a * b) / HCF`."
+      },
+      {
+        "title": "Keep Taking Inputs Until 'x'",
+        "difficulty": "Easy",
+        "prompt": "Write pseudocode that keeps reading inputs from the user and adds numbers to a running sum until the user enters `'x'`, then prints the sum.",
+        "hint": "Use a `while` loop checking `input != 'x'`, parsing valid numbers into `sum`."
+      }
+    ],
+    "7": [
+      {
+        "title": "JDK vs JRE vs JVM Trace",
+        "difficulty": "Concept",
+        "prompt": "Draw the compilation-to-execution pipeline from `Main.java` to machine code, clearly labeling where JDK, JRE, `javac`, `.class` bytecode, and JVM sit.",
+        "hint": "JDK = JRE + dev tools (`javac`); JRE = JVM + core libraries; JVM executes bytecode on any OS."
+      },
+      {
+        "title": "Verify CLI Compile & Run",
+        "difficulty": "Easy",
+        "prompt": "Write `Hello.java` in a text editor, compile it manually using `javac Hello.java`, inspect the generated `.class` file, and run it with `java Hello`.",
+        "hint": "Make sure the filename matches the `public class` name."
+      }
+    ],
+    "8": [
+      {
+        "title": "Even/Odd, Simple Interest & Largest of Two",
+        "difficulty": "Easy",
+        "prompt": "Write Java programs using `Scanner` to: (1) check even/odd, (2) compute Simple Interest `(P * T * R) / 100`, and (3) print the larger of two numbers.",
+        "hint": "Use `Scanner in = new Scanner(System.in);` and pick `double` or `long` where decimals/large values apply."
+      },
+      {
+        "title": "Type Promotion & Overflow Lab",
+        "difficulty": "Concept",
+        "prompt": "Predict and verify the output of `byte b = 50; b = (byte)(b * 2);` vs `b = b * 2;` and `(int)(257)` cast to `byte`.",
+        "hint": "Java promotes `byte`/`short`/`char` operands to `int` in expressions; casting `257` to `byte` computes `257 % 256 = 1`."
+      },
+      {
+        "title": "INR to USD & Fibonacci Check",
+        "difficulty": "Easy",
+        "prompt": "Write a program that converts Rupees to USD and another that prints the first `n` Fibonacci numbers using a `while` loop, stepping through 3 iterations with your IDE debugger.",
+        "hint": "Set a breakpoint inside the loop and watch `a`, `b`, and `count` change step-by-step."
+      }
+    ],
+    "9": [
+      {
+        "title": "Count Digit Occurrences",
+        "difficulty": "Easy",
+        "prompt": "Given an integer `n` (e.g., `1385757879`) and a target digit `d` (`7`), count how many times `d` appears in `n` without converting to a `String`.",
+        "hint": "Extract the last digit with `n % 10`, compare with `d`, then divide `n /= 10`."
+      },
+      {
+        "title": "Reverse a Number & Check Palindrome",
+        "difficulty": "Easy",
+        "prompt": "Reverse an integer `n` (e.g., `23597` -> `79532`) mathematically and check if the original number is a palindrome.",
+        "hint": "`ans = ans * 10 + (n % 10); n /= 10;`"
+      },
+      {
+        "title": "Interactive Looping Calculator",
+        "difficulty": "Easy",
+        "prompt": "Build a calculator that reads an operator (`+`, `-`, `*`, `/`, `%`) and two numbers repeatedly, handles divide-by-zero safely, and exits on `'x'` or `'X'`.",
+        "hint": "Use `in.next().trim().charAt(0)` and check exit condition before reading operands."
+      }
+    ],
+    "10": [
+      {
+        "title": "Day Name & Weekday/Weekend Classifier",
+        "difficulty": "Easy",
+        "prompt": "Using Java's enhanced `switch` syntax (`->`), map `1..7` to Monday..Sunday and group `1..5` as Weekday and `6, 7` as Weekend without duplicate bodies.",
+        "hint": "Enhanced switch allows `case 1, 2, 3, 4, 5 -> System.out.println(\"Weekday\");` with no `break` needed."
+      },
+      {
+        "title": "Nested Switch Employee Directory",
+        "difficulty": "Easy",
+        "prompt": "Write a nested `switch` that takes `empId` and `department` (`IT`, `Management`) and prints the employee's name and role.",
+        "hint": "Match `empId` in the outer switch; for shared IDs, switch on `department` inside the case."
+      }
+    ],
+    "11": [
+      {
+        "title": "Prime Checker & Primes in Range",
+        "difficulty": "Easy",
+        "prompt": "Write `boolean isPrime(int n)` running in `O(sqrt(n))` time, then use it in a second method `printPrimes(int start, int end)`.",
+        "hint": "Handle `n <= 1` as `false`; loop `c = 2` while `c * c <= n`."
+      },
+      {
+        "title": "All 3-Digit Armstrong Numbers",
+        "difficulty": "Easy",
+        "prompt": "Write `boolean isArmstrong(int n)` (sum of cubes of digits equals `n`, e.g. `153`) and print all 3-digit Armstrong numbers from `100` to `999`.",
+        "hint": "Extract each digit with `% 10`, add `rem * rem * rem` to `sum`, and compare `sum == original`."
+      },
+      {
+        "title": "Pass-by-Value, VarArgs & Overloading",
+        "difficulty": "Concept",
+        "prompt": "Write: (1) a `swap(int[] arr, int i, int j)` method that actually mutates the array, and (2) overloaded `sum(int a, int b)` and `sum(int... nums)` methods.",
+        "hint": "VarArgs (`int... nums`) is treated as an `int[]` inside the method and must be the last parameter."
+      }
+    ],
+    "12": [
+      {
+        "title": "Swap, Max & In-Place Array Reverse",
+        "difficulty": "Easy",
+        "prompt": "Write methods to: (1) find the max element in a range `[start, end]`, and (2) reverse an array in-place using two pointers (`start` and `end`).",
+        "hint": "Loop `while (start < end)`, swap `arr[start]` and `arr[end]`, then `start++`, `end--`."
+      },
+      {
+        "title": "Second Largest Element (Single Pass)",
+        "difficulty": "Easy",
+        "prompt": "Find the second largest distinct element in an `int[]` array in a single `O(N)` pass without sorting.",
+        "hint": "Track `max` and `secondMax`; when `x > max`, update `secondMax = max; max = x;`."
+      },
+      {
+        "title": "2D ArrayList Matrix Input & Row Sum",
+        "difficulty": "Easy",
+        "prompt": "Create an `ArrayList<ArrayList<Integer>>` of `3` rows, populate it from input, and print each row along with its sum.",
+        "hint": "Remember to initialize each inner `new ArrayList<>()` before calling `.get(i).add(...)`."
+      }
+    ],
+    "13": [
+      {
+        "title": "Linear Search in 1D, 2D & Strings",
+        "difficulty": "Easy",
+        "prompt": "Implement linear search to: (1) check if a character exists in a `String`, and (2) return `[row, col]` of a target in a 2D `int[][]` matrix (`[-1, -1]` if absent).",
+        "hint": "Convert string checks with `str.charAt(i)` or `str.toCharArray()`."
+      },
+      {
+        "title": "Find Numbers with Even Number of Digits",
+        "difficulty": "Easy",
+        "prompt": "Given an integer array `nums`, return how many of them contain an even number of digits (e.g., `[12, 345, 2, 6, 7896]` -> `2`).",
+        "hint": "Count digits in `O(1)` using `(int)(Math.log10(num)) + 1` (handle `num < 0` with `-num`, and `0` as 1 digit).",
+        "url": "https://leetcode.com/problems/find-numbers-with-even-number-of-digits/",
+        "urlLabel": "LeetCode 1295 ↗"
+      },
+      {
+        "title": "Richest Customer Wealth",
+        "difficulty": "Easy",
+        "prompt": "Given an `m x n` grid `accounts` where `accounts[i][j]` is the money the `i`-th customer has in the `j`-th bank, return the maximum wealth among all customers.",
+        "hint": "Sum each row in a nested loop and keep `max = Math.max(max, rowSum)`.",
+        "url": "https://leetcode.com/problems/richest-customer-wealth/",
+        "urlLabel": "LeetCode 1672 ↗"
+      }
+    ],
+    "14": [
+      {
+        "title": "Binary Search (Overflow-Safe)",
+        "difficulty": "Easy",
+        "prompt": "Implement iterative Binary Search returning the index of `target` in a sorted array (or `-1`), avoiding integer overflow when computing `mid`.",
+        "hint": "Use `int mid = start + (end - start) / 2;` instead of `(start + end) / 2`.",
+        "url": "https://leetcode.com/problems/binary-search/",
+        "urlLabel": "LeetCode 704 ↗"
+      },
+      {
+        "title": "Order-Agnostic Binary Search",
+        "difficulty": "Easy",
+        "prompt": "Write Binary Search that works whether the input array is sorted in ascending OR descending order without being told which one.",
+        "hint": "Compare `arr[0] < arr[arr.length - 1]` to set `boolean isAsc`, then branch on `isAsc` when adjusting `start`/`end`."
+      }
+    ],
+    "15": [
+      {
+        "title": "Ceiling & Floor of a Number",
+        "difficulty": "Easy",
+        "prompt": "Given a sorted array and a `target`, find: (1) Ceiling (smallest element `>= target`) and (2) Floor (greatest element `<= target`).",
+        "hint": "When the standard binary search loop ends without a match (`start > end`), `start` points to the ceiling and `end` points to the floor."
+      },
+      {
+        "title": "First & Last Position of Element in Sorted Array",
+        "difficulty": "Medium",
+        "prompt": "Given a sorted array `nums` and `target`, return `[firstIndex, lastIndex]` in `O(log N)` time, or `[-1, -1]` if not found.",
+        "hint": "Run binary search twice: when `nums[mid] == target`, record `ans = mid` and keep searching left (`end = mid - 1`) for first, or right (`start = mid + 1`) for last.",
+        "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+        "urlLabel": "LeetCode 34 ↗"
+      },
+      {
+        "title": "Peak Index & Search in Rotated Sorted Array",
+        "difficulty": "Medium",
+        "prompt": "Solve both: (1) Peak Index in a Mountain Array (`O(log N)`), and (2) Search a `target` in a Rotated Sorted Array with distinct elements.",
+        "hint": "In a mountain array, compare `arr[mid]` with `arr[mid + 1]`. In a rotated array, find the pivot (where `arr[mid] > arr[mid + 1]`) or check which half is sorted.",
+        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+        "urlLabel": "LeetCode 33 ↗"
+      },
+      {
+        "title": "Split Array Largest Sum (BS on Answer)",
+        "difficulty": "Hard",
+        "prompt": "Split `nums` into `k` non-empty contiguous subarrays so the largest subarray sum is minimized.",
+        "hint": "Binary search the answer between `[max(nums), sum(nums)]`. For a candidate `mid`, greedily count how many pieces you need so no piece exceeds `mid`.",
+        "url": "https://leetcode.com/problems/split-array-largest-sum/",
+        "urlLabel": "LeetCode 410 ↗"
+      }
+    ],
+    "16": [
+      {
+        "title": "Search in Row-Wise & Column-Wise Sorted Matrix",
+        "difficulty": "Medium",
+        "prompt": "Given an `m x n` matrix where every row and every column is sorted ascending, find `target` in `O(m + n)` time.",
+        "hint": "Start at the top-right corner `(0, n - 1)`. If `mat[r][c] > target`, move left (`c--`); if `< target`, move down (`r++`)."
+      },
+      {
+        "title": "Search in a Strictly Sorted 2D Matrix",
+        "difficulty": "Medium",
+        "prompt": "Every row is sorted and the first element of each row is greater than the last element of the previous row. Find `target` in `O(log(m * n))` time.",
+        "hint": "Treat the matrix as a flattened sorted array of length `m * n`, mapping `mid` to `[mid / cols][mid % cols]` (or binary search middle column + 2 remaining rows).",
+        "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+        "urlLabel": "LeetCode 74 ↗"
+      }
+    ],
+    "17": [
+      {
+        "title": "Bubble Sort with Best-Case O(N) Optimization",
+        "difficulty": "Easy",
+        "prompt": "Implement Bubble Sort and add a `boolean swapped` flag so an already-sorted array finishes after 1 pass in `O(N)` time.",
+        "hint": "If an entire inner pass finishes with `swapped == false`, `break` out of the outer loop."
+      },
+      {
+        "title": "Stability & Swap Trace",
+        "difficulty": "Concept",
+        "prompt": "Explain why Bubble Sort is stable (preserves relative order of equal keys) and what changes if you swap on `arr[j] <= arr[j - 1]` instead of `<`.",
+        "hint": "Strict inequality avoids swapping equal elements, preserving stability."
+      }
+    ],
+    "18": [
+      {
+        "title": "Selection Sort (Max-to-End or Min-to-Start)",
+        "difficulty": "Easy",
+        "prompt": "Implement Selection Sort by finding the maximum element in `0..last` and swapping it into `last`.",
+        "hint": "Write helper `getMaxIndex(arr, start, end)` and `swap(arr, maxIdx, last)`."
+      },
+      {
+        "title": "Why Selection Sort is Unstable",
+        "difficulty": "Concept",
+        "prompt": "Construct a 3-element array with duplicate values (like `[4a, 4b, 1]`) and trace how Selection Sort breaks stability.",
+        "hint": "Swapping `4a` with `1` moves `4a` behind `4b`."
+      }
+    ],
+    "19": [
+      {
+        "title": "Insertion Sort Implementation",
+        "difficulty": "Easy",
+        "prompt": "Implement Insertion Sort where each index `i` inserts `arr[i]` into the already sorted prefix `0..i-1` by swapping/shifting left.",
+        "hint": "Outer loop `i = 0..n-2`; inner loop `j = i + 1` down to `1`, breaking early as soon as `arr[j] >= arr[j - 1]`."
+      },
+      {
+        "title": "When Insertion Sort Beats Quick/Merge Sort",
+        "difficulty": "Concept",
+        "prompt": "Explain why Insertion Sort is `O(N)` on nearly sorted arrays and why Java/Python's hybrid sorts (Timsort/Dual-Pivot) switch to it for small subarrays.",
+        "hint": "Low overhead, in-place, stable, and skips inner iterations when elements are already near their final position."
+      }
+    ],
+    "20": [
+      {
+        "title": "Cycle Sort for 1..N",
+        "difficulty": "Easy",
+        "prompt": "Given an array of `N` numbers containing `1..N` in arbitrary order, sort it in `O(N)` time and `O(1)` extra space.",
+        "hint": "While `arr[i] != arr[arr[i] - 1]`, swap `arr[i]` with its correct index `arr[i] - 1`; otherwise `i++`."
+      },
+      {
+        "title": "Missing Number & Find All Disappeared Numbers",
+        "difficulty": "Easy",
+        "prompt": "Solve Missing Number (range `0..N`) and Find All Numbers Disappeared in an Array (range `1..N`) using Cycle Sort in `O(N)` time & `O(1)` space.",
+        "hint": "After Cycle Sort, scan once: any index where `nums[i] != i` (or `i + 1`) reveals the missing number(s).",
+        "url": "https://leetcode.com/problems/missing-number/",
+        "urlLabel": "LeetCode 268 ↗"
+      },
+      {
+        "title": "Find Duplicate & All Duplicates in Array",
+        "difficulty": "Medium",
+        "prompt": "Given an array of length `N` with values in `1..N-1` (or `1..N`), find the duplicate(s) without modifying space complexity beyond `O(1)`.",
+        "hint": "During Cycle Sort, if `nums[i] != i + 1` and `nums[i] == nums[nums[i] - 1]`, you found a duplicate.",
+        "url": "https://leetcode.com/problems/find-all-duplicates-in-an-array/",
+        "urlLabel": "LeetCode 442 ↗"
+      },
+      {
+        "title": "First Missing Positive",
+        "difficulty": "Hard",
+        "prompt": "Given an unsorted integer array (may contain negatives, zeros, and numbers > N), find the smallest missing positive integer in `O(N)` time and `O(1)` space.",
+        "hint": "Ignore values `<= 0` or `> nums.length` during Cycle Sort; the first index where `nums[i] != i + 1` gives `i + 1`.",
+        "url": "https://leetcode.com/problems/first-missing-positive/",
+        "urlLabel": "LeetCode 41 ↗"
+      }
+    ],
+    "21": [
+      {
+        "title": "String Pool vs `new String()` & `StringBuilder`",
+        "difficulty": "Concept",
+        "prompt": "Explain why `\"a\" == \"a\"` is `true` while `new String(\"a\") == new String(\"a\")` is `false`, and why concatenating `'a'..'z'` in a loop with `String` takes `O(N^2)` vs `O(N)` with `StringBuilder`.",
+        "hint": "Strings are immutable and interned in the String Pool; `StringBuilder` mutates an internal char buffer."
+      },
+      {
+        "title": "Valid Palindrome Check",
+        "difficulty": "Easy",
+        "prompt": "Write a method to check if a string is a palindrome (first ignoring case, then extending it to ignore non-alphanumeric characters).",
+        "hint": "Use two pointers `start` and `end`, skipping characters where `!Character.isLetterOrDigit(c)`.",
+        "url": "https://leetcode.com/problems/valid-palindrome/",
+        "urlLabel": "LeetCode 125 ↗"
+      }
+    ],
+    "22": [
+      {
+        "title": "Diamond & Hollow Pyramid Patterns",
+        "difficulty": "Easy",
+        "prompt": "Print: (1) a Diamond star pattern of `2*n - 1` rows, and (2) a Hollow Pyramid star pattern using the 3-step formula (outer rows, inner cols, spacing).",
+        "hint": "For row `r` from `0` to `2*n - 1`: `colsInRow = r > n ? 2*n - r : r`, and `spaces = n - colsInRow`."
+      },
+      {
+        "title": "Concentric Number Square Pattern",
+        "difficulty": "Medium",
+        "prompt": "For `n = 4`, print a `7 x 7` square whose outer border is `4`, next ring is `3`, inner ring is `2`, and center is `1`.",
+        "hint": "At cell `(r, c)`, the value is `n - Math.min(Math.min(r, c), Math.min(2*n - 2 - r, 2*n - 2 - c))` (for 0-indexed `0..2n-2`)."
+      }
+    ],
+    "23": [
+      {
+        "title": "Call Stack Trace: Print 1..N vs N..1",
+        "difficulty": "Easy",
+        "prompt": "Write recursive `print(n)` that prints `1..n`, and trace the exact call stack frames and return order for `n = 4`.",
+        "hint": "Printing BEFORE the recursive call prints `n..1`; printing AFTER the recursive call prints `1..n`."
+      },
+      {
+        "title": "Recursive Fibonacci & Binary Search",
+        "difficulty": "Easy",
+        "prompt": "Implement recursive `fib(n)` and recursive `binarySearch(arr, target, s, e)`. Identify which arguments belong in the method signature vs inside the body.",
+        "hint": "Put state needed by future recursive calls (`s`, `e`) in parameters; put temporary values (`mid`) in the body."
+      }
+    ],
+    "24": [
+      {
+        "title": "Derive Big-O for Loops & Recurrences",
+        "difficulty": "Concept",
+        "prompt": "Find the time & space complexity of: (1) `for(i=0;i<n;i++) for(j=0;j<i;j++)`, (2) `T(N) = T(N/2) + O(1)`, (3) `T(N) = 2T(N/2) + O(N)`, and (4) `T(N) = T(N-1) + T(N-2)`.",
+        "hint": "(1) `O(N^2)`, (2) `O(log N)`, (3) `O(N log N)`, (4) `O(phi^N)` (~`O(2^N)`), space `O(N)` max stack depth."
+      },
+      {
+        "title": "Solve a Recurrence with Akra-Bazzi / Master Theorem",
+        "difficulty": "Medium",
+        "prompt": "Compute the time complexity of `T(N) = T(N/3) + T(2N/3) + N` and `T(N) = 2T(N/2) + N log N`.",
+        "hint": "In `T(N/3) + T(2N/3) + N`, each recursion tree level sums to `N` and max depth is `log_{3/2}(N)`, giving `O(N log N)`."
+      }
+    ],
+    "25": [
+      {
+        "title": "Single Non-Duplicate & Odd/Even via Bitwise",
+        "difficulty": "Easy",
+        "prompt": "Use bitwise operators to: (1) check if `n` is odd, and (2) find the single number in an array where every other number appears twice (`[2, 3, 2, 4, 4]`).",
+        "hint": "`(n & 1) == 1` checks odd; XOR all elements together because `a ^ a = 0` and `a ^ 0 = a`.",
+        "url": "https://leetcode.com/problems/single-number/",
+        "urlLabel": "LeetCode 136 ↗"
+      },
+      {
+        "title": "Bit Masks: Get/Set/Reset i-th Bit & Nth Magic Number",
+        "difficulty": "Medium",
+        "prompt": "Write functions to get, set, and clear the `i`-th bit of `n`, and compute the `n`-th Magic Number (sum of unique powers of `5`, where `1 -> 5, 2 -> 25, 3 -> 30`).",
+        "hint": "Mask is `1 << i`. For Magic Number, iterate bits of `n` (`n & 1`) multiplying base `5` each step."
+      },
+      {
+        "title": "Power of Two, Set Bit Count & Range XOR",
+        "difficulty": "Medium",
+        "prompt": "(1) Check if `n > 0` is a power of 2 in `O(1)`, (2) count set bits using Brian Kernighan's trick `n & (n - 1)`, and (3) compute `XOR(a..b)` in `O(1)`.",
+        "hint": "`XOR(0..n)` repeats with period 4 (`n % 4`: 0->n, 1->1, 2->n+1, 3->0). Then `XOR(a..b) = XOR(0..b) ^ XOR(0..a-1)`."
+      }
+    ],
+    "26": [
+      {
+        "title": "Sieve of Eratosthenes",
+        "difficulty": "Medium",
+        "prompt": "Print all prime numbers `<= N` in `O(N log(log N))` time using a boolean `primes[N + 1]` array.",
+        "hint": "For `i = 2` while `i * i <= N`, if `!primes[i]`, mark multiples starting from `i * i` with step `i`.",
+        "url": "https://leetcode.com/problems/count-primes/",
+        "urlLabel": "LeetCode 204 ↗"
+      },
+      {
+        "title": "Binary Search Square Root with Precision",
+        "difficulty": "Medium",
+        "prompt": "Compute `sqrt(n)` up to `p` decimal places (e.g., `n = 40, p = 3 -> 6.324`) without `Math.sqrt`.",
+        "hint": "Binary search the integer part in `0..n`, then increment decimal places `0.1`, `0.01`, `0.001`."
+      },
+      {
+        "title": "Euclidean GCD, LCM & Sorted Factors",
+        "difficulty": "Easy",
+        "prompt": "Implement recursive `gcd(a, b)`, `lcm(a, b)`, and print all factors of `N` in sorted order in `O(sqrt(N))` time.",
+        "hint": "Collect `i` in `1..sqrt(N)` and store `N / i` in a list to print in reverse after the loop."
+      }
+    ],
+    "27": [
+      {
+        "title": "Sum & Product of Digits Recursively",
+        "difficulty": "Easy",
+        "prompt": "Write recursive functions `sumDigits(n)` and `prodDigits(n)` (e.g., `1342` -> sum `10`, product `24`).",
+        "hint": "Base case `n == 0` returns `0` for sum, and `n % 10 == n` returns `n` for product."
+      },
+      {
+        "title": "Reverse Number, Palindrome & Count Zeros",
+        "difficulty": "Easy",
+        "prompt": "Write recursive methods to: (1) reverse a number without global variables, and (2) count the number of zeros in an integer (e.g., `30204 -> 2`).",
+        "hint": "Pass `digits = (int)Math.log10(n) + 1` or carry the accumulated `count` in a private helper function."
+      },
+      {
+        "title": "Steps to Reduce a Number to Zero",
+        "difficulty": "Easy",
+        "prompt": "If `num` is even divide by 2, else subtract 1. Return total steps to reach 0 using recursion.",
+        "hint": "Helper `steps(num, count)`: base `num == 0` returns `count`.",
+        "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+        "urlLabel": "LeetCode 1342 ↗"
+      }
+    ],
+    "28": [
+      {
+        "title": "Is Array Sorted Recursively",
+        "difficulty": "Easy",
+        "prompt": "Check whether an `int[]` array is sorted in ascending order using recursion (no loops).",
+        "hint": "Base case `index == arr.length - 1` returns `true`; otherwise `arr[index] <= arr[index + 1] && isSorted(arr, index + 1)`."
+      },
+      {
+        "title": "Return All Target Indices (With & Without List Param)",
+        "difficulty": "Medium",
+        "prompt": "Solve Find All Indices of `target` in an array twice: (1) passing `ArrayList<Integer> ans` as a parameter, and (2) creating a fresh `ArrayList` inside each recursive frame and merging.",
+        "hint": "In approach 2, merge `ansFromBelowCalls` via `list.addAll(ansFromBelowCalls)` before returning."
+      },
+      {
+        "title": "Recursive Rotated Binary Search",
+        "difficulty": "Medium",
+        "prompt": "Implement search in a rotated sorted array purely recursively using `s`, `e`, and `m`.",
+        "hint": "Check if left half `arr[s] <= arr[m]` is sorted; recurse on the half where `target` logically fits."
+      }
+    ],
+    "29": [
+      {
+        "title": "Recursive Triangle Patterns",
+        "difficulty": "Easy",
+        "prompt": "Print both an inverted triangle and an upright right triangle of `*` using `(r, c)` recursion with zero loops.",
+        "hint": "When `c < r`, print `*` and call `(r, c + 1)`; when `c == r`, print newline and call `(r - 1, 0)` (or print after recursion for upright)."
+      },
+      {
+        "title": "Recursive Bubble Sort & Selection Sort",
+        "difficulty": "Medium",
+        "prompt": "Convert iterative Bubble Sort and Selection Sort into `(r, c)` recursive functions.",
+        "hint": "For Selection Sort, carry `maxIdx` in parameters across `c` until `c == r`, then swap `arr[maxIdx]` with `arr[r - 1]`."
+      }
+    ],
+    "30": [
+      {
+        "title": "Merge Sort (Copy & In-Place Index Bounds)",
+        "difficulty": "Medium",
+        "prompt": "Implement Merge Sort using `Arrays.copyOfRange`, then rewrite it as `mergeSortInPlace(arr, s, e)` without slicing subarrays.",
+        "hint": "In `mergeInPlace(arr, s, m, e)`, use a temporary `mix` array of size `e - s`, merge `s..m` and `m..e`, then copy `mix` back to `arr[s..e]`."
+      },
+      {
+        "title": "Count Inversions via Merge Sort",
+        "difficulty": "Medium",
+        "prompt": "Count pairs `(i, j)` where `i < j` and `arr[i] > arr[j]` in `O(N log N)` time by modifying Merge Sort's merge step.",
+        "hint": "Whenever `right[j] < left[i]` during merge, add `(left.length - i)` to the inversion count."
+      }
+    ],
+    "31": [
+      {
+        "title": "Quick Sort with Middle Pivot",
+        "difficulty": "Medium",
+        "prompt": "Implement Quick Sort using Hoare-style two-pointer partitioning around `pivot = nums[s + (e - s) / 2]`.",
+        "hint": "Advance `s` while `nums[s] < pivot`, decrement `e` while `nums[e] > pivot`, swap if `s <= e`, then recurse on `(low, e)` and `(s, high)`."
+      },
+      {
+        "title": "Quick Sort vs Merge Sort Analysis",
+        "difficulty": "Concept",
+        "prompt": "Explain why Quick Sort is `O(N^2)` worst-case (and how random/middle pivot mitigates it), why it's `O(1)` heap auxiliary space, and why Merge Sort is preferred for Linked Lists.",
+        "hint": "Arrays give `O(1)` random access and cache locality for Quick Sort; Linked Lists merge in `O(1)` extra space without random access."
+      }
+    ],
+    "32": [
+      {
+        "title": "Skip Character / Skip Substring Recursively",
+        "difficulty": "Easy",
+        "prompt": "Write recursive functions to: (1) remove all `'a'` characters from a string, and (2) remove `\"apple\"` only when it's not `\"app\"` (or skip `\"app\"` when not `\"apple\"`).",
+        "hint": "Use `up.startsWith(\"apple\")` and `up.substring(5)`."
+      },
+      {
+        "title": "All Subsequences of a String",
+        "difficulty": "Medium",
+        "prompt": "Print and also return an `ArrayList<String>` of all `2^N` subsequences of `\"abc\"` using the take-it / leave-it recursion tree.",
+        "hint": "Left branch: `subseq(p + ch, up.substring(1))`; Right branch: `subseq(p, up.substring(1))`."
+      },
+      {
+        "title": "Subsets II (Iterative with Duplicates)",
+        "difficulty": "Medium",
+        "prompt": "Generate all unique subsets of an integer array that may contain duplicates (e.g., `[1, 2, 2]`) iteratively.",
+        "hint": "Sort the array first; if `arr[i] == arr[i - 1]`, only append `arr[i]` to subsets created in the previous step (`start = prevEnd + 1`).",
+        "url": "https://leetcode.com/problems/subsets-ii/",
+        "urlLabel": "LeetCode 90 ↗"
+      }
+    ],
+    "33": [
+      {
+        "title": "String Permutations (Processed / Unprocessed)",
+        "difficulty": "Medium",
+        "prompt": "Generate and count all `N!` permutations of `\"abc\"` by inserting `ch = up.charAt(0)` into every valid position `0..p.length()` of `p`.",
+        "hint": "Inside loop `i = 0..p.length()`: `f = p.substring(0, i)`, `s = p.substring(i)`, recurse with `f + ch + s`."
+      },
+      {
+        "title": "Permutations of an Integer Array",
+        "difficulty": "Medium",
+        "prompt": "Given distinct integers `nums`, return all possible permutations.",
+        "hint": "Either track a `boolean[] used` array or swap `nums[index]` with `nums[i]` for `i >= index` and backtrack.",
+        "url": "https://leetcode.com/problems/permutations/",
+        "urlLabel": "LeetCode 46 ↗"
+      }
+    ],
+    "34": [
+      {
+        "title": "Letter Combinations of a Phone Number",
+        "difficulty": "Medium",
+        "prompt": "Given digits `2-9`, return all possible letter combinations the number could represent on a phone keypad.",
+        "hint": "Map digit `d` to its character range (or lookup array `{\"\", \"\", \"abc\", \"def\", ...}`) and branch over each letter.",
+        "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+        "urlLabel": "LeetCode 17 ↗"
+      },
+      {
+        "title": "Dice Throw Combinations for Target Sum",
+        "difficulty": "Medium",
+        "prompt": "Given a `k`-faced die (1..k), return all dice roll sequences whose values sum to `target`.",
+        "hint": "Loop `i = 1..Math.min(k, target)` and recurse with `(p + i, target - i)`."
+      }
+    ],
+    "35": [
+      {
+        "title": "Maze Paths (Right, Down, Diagonal & Obstacles)",
+        "difficulty": "Medium",
+        "prompt": "In an `R x C` grid from `(0,0)` to `(R-1, C-1)`, print all paths moving Right, Down, or Diagonal, and then handle cells blocked by `false` in a `boolean[][] maze`.",
+        "hint": "Return immediately if `!maze[r][c]`."
+      },
+      {
+        "title": "All-4-Directions Maze with Path Matrix",
+        "difficulty": "Medium",
+        "prompt": "Find all paths from `(0,0)` to `(R-1, C-1)` moving Up, Down, Left, Right without revisiting a cell in the current path, and print the step-numbered path matrix.",
+        "hint": "Mark `maze[r][c] = false` (and `path[r][c] = step`) before recursing, then restore `maze[r][c] = true` (and `path[r][c] = 0`) on return — that's backtracking!"
+      }
+    ],
+    "36": [
+      {
+        "title": "N-Queens",
+        "difficulty": "Hard",
+        "prompt": "Place `N` queens on an `N x N` chessboard so no two queens attack each other, and print all valid board configurations.",
+        "hint": "Place one queen per row; check vertical column, upper-left diagonal, and upper-right diagonal in `isSafe(board, row, col)`.",
+        "url": "https://leetcode.com/problems/n-queens/",
+        "urlLabel": "LeetCode 51 ↗"
+      },
+      {
+        "title": "N-Knights Placement",
+        "difficulty": "Hard",
+        "prompt": "Place `K` knights on an `N x N` board such that no two knights attack each other, counting all valid placements.",
+        "hint": "Check the 4 upper L-shaped offsets `(-2,-1), (-2,+1), (-1,-2), (-1,+2)` before placing a knight at `(r, c)`."
+      },
+      {
+        "title": "Sudoku Solver",
+        "difficulty": "Hard",
+        "prompt": "Complete a partially filled `9 x 9` Sudoku board so each row, column, and `3 x 3` sub-box contains digits `1..9` without repetition.",
+        "hint": "Find the first empty cell, try `1..9` that passes `isSafe`, recurse, and reset to `'.'`/`0` if no digit leads to a solution.",
+        "url": "https://leetcode.com/problems/sudoku-solver/",
+        "urlLabel": "LeetCode 37 ↗"
+      }
+    ],
+    "37": [
+      {
+        "title": "Constructors, `this` Chaining & Copy Constructor",
+        "difficulty": "Easy",
+        "prompt": "Create a `Student` class with default, parameterized, and copy constructors, using `this(...)` to chain the default constructor to the parameterized one.",
+        "hint": "`this(...)` must be the very first statement inside a constructor."
+      },
+      {
+        "title": "`final` Keyword on Primitives vs Objects",
+        "difficulty": "Concept",
+        "prompt": "Demonstrate why `final Student s = new Student(\"A\"); s.name = \"B\";` compiles and mutates `s.name`, while `s = new Student(\"C\");` fails to compile.",
+        "hint": "`final` freezes the reference variable from being reassigned, not the internal fields of a mutable object."
+      }
+    ],
+    "38": [
+      {
+        "title": "Static Block & Execution Order Quiz",
+        "difficulty": "Concept",
+        "prompt": "Predict the exact print order of: a `static` block, an instance initializer block, `main()`, and a constructor when creating 2 objects of the same class.",
+        "hint": "`static` block runs once when the class loads; instance init + constructor run for each `new` object."
+      },
+      {
+        "title": "Implement Singleton Class",
+        "difficulty": "Easy",
+        "prompt": "Write a `DatabaseConnection` Singleton class that allows only one instance to ever exist across the application.",
+        "hint": "Make the constructor `private`, hold a `private static` instance, and return it via `public static getInstance()`."
+      }
+    ],
+    "39": [
+      {
+        "title": "Multilevel Inheritance & Polymorphism Hierarchy",
+        "difficulty": "Easy",
+        "prompt": "Build `Box -> BoxWeight -> BoxPrice` classes with `super(...)` constructor calls and demonstrate dynamic method dispatch (`Box ref = new BoxWeight(...)`).",
+        "hint": "Reference type determines which members are accessible at compile time; object type determines which overridden method runs at runtime."
+      },
+      {
+        "title": "Why `static` Methods Cannot Be Overridden",
+        "difficulty": "Concept",
+        "prompt": "Write a parent and child class both defining `static void greeting()`, call it via `Parent p = new Child(); p.greeting();` and explain the output.",
+        "hint": "Static methods belong to the class, not an instance, so they are resolved at compile time (method hiding, not overriding)."
+      }
+    ],
+    "40": [
+      {
+        "title": "Package Access Modifiers Matrix",
+        "difficulty": "Concept",
+        "prompt": "Create two packages `pkgA` and `pkgB` and test which of `private`, default, `protected`, and `public` fields are accessible from a subclass vs non-subclass in `pkgB`.",
+        "hint": "`protected` in another package is accessible ONLY through a subclass reference (`SubClass obj`), not via a `ParentClass` reference."
+      },
+      {
+        "title": "Override `Object.equals`, `hashCode` & `toString`",
+        "difficulty": "Easy",
+        "prompt": "Create a `Book(isbn, title)` class and override `equals`, `hashCode`, and `toString` so two `Book` objects with the same `isbn` are considered equal.",
+        "hint": "Check `this == obj`, `!(obj instanceof Book)`, and compare fields."
+      }
+    ],
+    "41": [
+      {
+        "title": "Multiple Inheritance via Interfaces",
+        "difficulty": "Easy",
+        "prompt": "Design a `SmartCar` class implementing `Engine`, `Brake`, and `Media` interfaces, and compose interchangeable implementations (`ElectricEngine` vs `PowerEngine`) so it can switch engines at runtime.",
+        "hint": "Composition + interfaces avoids diamond ambiguity and lets you swap `this.engine = new ElectricEngine()` cleanly."
+      },
+      {
+        "title": "Abstract Class vs Interface Design",
+        "difficulty": "Concept",
+        "prompt": "Give one concrete scenario where an `abstract class` is better than an `interface` (and vice versa), including Java 8 `default`/`static` methods in interfaces.",
+        "hint": "Use abstract classes when sharing mutable state/constructors across closely related classes; use interfaces for capabilities across unrelated classes."
+      }
+    ],
+    "42": [
+      {
+        "title": "Generic Custom ArrayList with Wildcards",
+        "difficulty": "Medium",
+        "prompt": "Implement `CustomGenArrayList<T>` backed by `Object[]` that doubles capacity when full, plus a static `printSum(List<? extends Number> list)` method.",
+        "hint": "Use `(T) data[index]` on `get` and `arr.length * 2` when `size == data.length`."
+      },
+      {
+        "title": "Lambda Comparator, Custom Exception & Deep Clone",
+        "difficulty": "Medium",
+        "prompt": "(1) Sort a `List<Student>` by marks descending using a lambda, (2) throw a custom `InvalidAgeException`, and (3) implement `Cloneable` with a deep copy of an internal array.",
+        "hint": "In `clone()`, call `Human twin = (Human) super.clone();` then explicitly copy `twin.arr = this.arr.clone();`."
+      }
+    ],
+    "43": [
+      {
+        "title": "ArrayList vs Vector & Enum with Methods",
+        "difficulty": "Easy",
+        "prompt": "Create an `enum TrafficLight` with `RED(30), YELLOW(5), GREEN(45)` duration fields, a `getDuration()` method, and an interface method `display()`.",
+        "hint": "Enums implicitly extend `java.lang.Enum` (so they can't extend another class, but CAN implement interfaces) and their constructors are private."
+      }
+    ],
+    "44": [
+      {
+        "title": "Build Singly, Doubly & Circular Linked Lists",
+        "difficulty": "Medium",
+        "prompt": "Implement `LL` (including `insertRec(val, index)`), `DLL` (`insertFirst`, `insertLast`, `insertAfter`, `displayReverse`), and `CLL` (`insert`, `delete`, `display`) from scratch.",
+        "hint": "In `insertRec(val, index, node)`, when `index == 0` return `new Node(val, node)`; otherwise set `node.next = insertRec(val, index - 1, node.next)`."
+      }
+    ],
+    "45": [
+      {
+        "title": "Remove Duplicates & Merge Two Sorted Lists",
+        "difficulty": "Easy",
+        "prompt": "Solve LeetCode 83 (Remove Duplicates from Sorted List) and LeetCode 21 (Merge Two Sorted Lists) in `O(N)` time.",
+        "hint": "Use a dummy head node when merging two sorted lists to avoid special-casing the first node.",
+        "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+        "urlLabel": "LeetCode 21 ↗"
+      },
+      {
+        "title": "Cycle Detection, Cycle Length & Cycle Start",
+        "difficulty": "Medium",
+        "prompt": "Using fast/slow pointers: (1) detect if a cycle exists, (2) compute the cycle length, and (3) find the exact node where the cycle begins (plus Happy Number!).",
+        "hint": "Once `fast == slow`, keep `fast` fixed and move `slow` step-by-step to count cycle length `L`. Then advance `s` by `L` and move `f` and `s` at 1x until they meet.",
+        "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
+        "urlLabel": "LeetCode 142 ↗"
+      },
+      {
+        "title": "Reverse LL, Palindrome LL & Reorder List",
+        "difficulty": "Medium",
+        "prompt": "Master the in-place reversal pattern: (1) Reverse LL iteratively & recursively, (2) Palindrome Linked List, (3) Reverse Sublist / K-Group, and (4) Reorder List (`L0 -> Ln -> L1 -> Ln-1`).",
+        "hint": "Find middle with slow/fast -> reverse second half -> interleave or compare -> (optionally) re-reverse to restore.",
+        "url": "https://leetcode.com/problems/reverse-linked-list/",
+        "urlLabel": "LeetCode 206 ↗"
+      }
+    ],
+    "46": [
+      {
+        "title": "Custom Stack, Dynamic Stack & Circular Queue",
+        "difficulty": "Medium",
+        "prompt": "Implement `CustomStack`, `DynamicStack` (resizes `2x` on push when full), and `CircularQueue` using `front`, `end`, `size`, and modulo `% data.length`.",
+        "hint": "In `CircularQueue`, `remove()` increments `front = (front + 1) % data.length` and decrements `size`, achieving `O(1)` dequeue."
+      }
+    ],
+    "47": [
+      {
+        "title": "Queue Using Stacks & Valid Parentheses",
+        "difficulty": "Easy",
+        "prompt": "Implement a FIFO Queue using two Stacks (amortized `O(1)` pop/peek), and solve Valid Parentheses + Minimum Add to Make Parentheses Valid.",
+        "hint": "Use `first` stack for `push` and `second` stack for `pop/peek`, transferring elements from `first` to `second` only when `second` is empty.",
+        "url": "https://leetcode.com/problems/valid-parentheses/",
+        "urlLabel": "LeetCode 20 ↗"
+      },
+      {
+        "title": "Game of Two Stacks",
+        "difficulty": "Medium",
+        "prompt": "Given two stacks of non-negative integers and `maxSum`, find the maximum number of elements you can pop across both stacks without their sum exceeding `maxSum`.",
+        "hint": "Recursively try popping from stack A vs stack B (or use two-pointer prefix sums: take as many from A as possible, then add from B while popping from A if over `maxSum`)."
+      },
+      {
+        "title": "Largest Rectangle in Histogram",
+        "difficulty": "Hard",
+        "prompt": "Given `heights[]` of histogram bars of width 1, find the area of the largest rectangle in `O(N)` time.",
+        "hint": "Maintain a monotonically increasing stack of indices; whenever `heights[i] < heights[stack.peek()]`, pop and compute area using the new `stack.peek()` as left boundary and `i` as right boundary.",
+        "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+        "urlLabel": "LeetCode 84 ↗"
+      }
+    ],
+    "48": [
+      {
+        "title": "Bulletproof Console Tic-Tac-Toe",
+        "difficulty": "Easy",
+        "prompt": "Build the `3 x 3` Tic-Tac-Toe game with out-of-bounds checks, occupied-cell rejection, draw detection when 9 moves complete, and row/col/diagonal win detection.",
+        "hint": "Track `movesCount`; if `movesCount == 9` and `!gameOver`, declare a draw."
+      }
+    ],
+    "49": [
+      {
+        "title": "Binary Tree Traversals & Balanced BST Build",
+        "difficulty": "Medium",
+        "prompt": "Implement a Binary Tree with Preorder, Inorder, and Postorder traversals, plus a BST `populateSorted(int[] nums)` that inserts a sorted array without skewing into `O(N)` height.",
+        "hint": "Insert `nums[mid]`, then recursively populate `[start, mid - 1]` and `[mid + 1, end]`."
+      }
+    ],
+    "50": [
+      {
+        "title": "AVL Tree Self-Balancing Rotations",
+        "difficulty": "Hard",
+        "prompt": "Implement AVL Tree insertion handling all 4 imbalance cases (`LL`, `RR`, `LR`, `RL`), insert `1..1000` sequentially, and assert `height <= 15`.",
+        "hint": "After updating `node.height`, check `height(left) - height(right)`: if `> 1`, inspect `left.left` vs `left.right` height to choose Right Rotate vs Left-Right Rotate."
+      }
+    ],
+    "51": [
+      {
+        "title": "Segment Tree for Range Sum & Point Update",
+        "difficulty": "Hard",
+        "prompt": "Build a Segment Tree over an `int[]` array supporting `query(qsi, qei)` and `update(index, value)` both in `O(log N)` time.",
+        "hint": "Handle 3 query cases: completely inside (return `node.data`), completely outside (return identity `0`), or partial overlap (recurse left + right)."
+      }
+    ],
+    "52": [
+      {
+        "title": "StringBuffer Formatter & Random String",
+        "difficulty": "Easy",
+        "prompt": "Use `StringBuffer` to generate a random `N`-character string, strip all whitespace from a sentence (`replaceAll`), and format a `double` with `DecimalFormat(\"00.0000\")`.",
+        "hint": "`StringBuffer` is synchronized/thread-safe whereas `StringBuilder` is faster for single-threaded code."
+      }
+    ],
+    "53": [
+      {
+        "title": "100 Factorial & Exact Currency Math",
+        "difficulty": "Easy",
+        "prompt": "Compute `100!` using `BigInteger`, and compare `0.04 - 0.03` in `double` vs `BigDecimal` (initialized via `String` constructor).",
+        "hint": "Always construct `new BigDecimal(\"0.04\")` from a `String`, not a `double` literal, to avoid IEEE-754 representation error."
+      }
+    ],
+    "54": [
+      {
+        "title": "Line, Word Counter & File Copier",
+        "difficulty": "Easy",
+        "prompt": "Read a `.txt` file using `BufferedReader` inside a `try-with-resources` block, count its lines and words, and write a summary report using `BufferedWriter`.",
+        "hint": "`try (BufferedReader br = new BufferedReader(new FileReader(\"input.txt\")))` closes streams automatically even on exceptions."
+      }
+    ],
+    "55": [
+      {
+        "title": "BFS Level Order, Zigzag & Right Side View",
+        "difficulty": "Medium",
+        "prompt": "Solve BFS traversal variants using a `Queue` / `Deque`: Level Order (LC 102), Zigzag Level Order (LC 103), and Binary Tree Right Side View (LC 199).",
+        "hint": "Capture `int levelSize = queue.size()` at the start of each level; for Right Side View, record the node when `i == levelSize - 1`.",
+        "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+        "urlLabel": "LeetCode 102 ↗"
+      },
+      {
+        "title": "Cousins, Symmetric & Invert Binary Tree",
+        "difficulty": "Easy",
+        "prompt": "Check if two nodes `x, y` are cousins (same depth, different parents - LC 993), invert a binary tree (LC 226), and check mirror symmetry (LC 101).",
+        "hint": "For Symmetric Tree, compare `left.left` with `right.right` AND `left.right` with `right.left`."
+      },
+      {
+        "title": "Diameter & Lowest Common Ancestor (LCA)",
+        "difficulty": "Medium",
+        "prompt": "Compute Diameter of Binary Tree (LC 543) in `O(N)` and find Lowest Common Ancestor of two nodes (LC 236).",
+        "hint": "For Diameter, return `Math.max(leftH, rightH) + 1` while updating global `diameter = Math.max(diameter, leftH + rightH)`. For LCA, if both `left` and `right` return non-null, current node is LCA.",
+        "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+        "urlLabel": "LeetCode 236 ↗"
+      },
+      {
+        "title": "Flatten BT, Serialize/Deserialize & Max Path Sum",
+        "difficulty": "Hard",
+        "prompt": "Tackle the big three DFS problems: (1) Flatten Binary Tree to Linked List in `O(1)` space (LC 114), (2) Serialize & Deserialize Binary Tree (LC 297), and (3) Binary Tree Max Path Sum (LC 124).",
+        "hint": "In Max Path Sum, clamp negative branch contributions to `0` (`Math.max(0, dfs(node.left))`) before updating global max with `left + right + node.val`.",
+        "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+        "urlLabel": "LeetCode 124 ↗"
+      }
+    ],
+    "56": [
+      {
+        "title": "Min-Heap From Scratch & HeapSort",
+        "difficulty": "Medium",
+        "prompt": "Implement `Heap<T extends Comparable<T>>` with `insert` (`upheap`), `remove` (`downheap`), `O(N)` bottom-up `heapify`, and `heapSort`.",
+        "hint": "For 0-indexed array: `parent = (i - 1) / 2`, `left = 2 * i + 1`, `right = 2 * i + 2`."
+      },
+      {
+        "title": "Kth Largest Element via PriorityQueue",
+        "difficulty": "Medium",
+        "prompt": "Find the `k`-th largest element in an unsorted array using a Min-Heap (`PriorityQueue`) of size `k` in `O(N log k)` time.",
+        "hint": "Push elements to a min-heap; whenever `pq.size() > k`, `pq.poll()`. The top of the heap at the end is the answer.",
+        "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+        "urlLabel": "LeetCode 215 ↗"
+      }
+    ],
+    "57": [
+      {
+        "title": "Custom HashMap with Chaining & Rehashing",
+        "difficulty": "Medium",
+        "prompt": "Build a generic `HashMapCustom<K, V>` using an array of `LinkedList<Entity>` buckets, `Math.abs(key.hashCode()) % list.size()`, and rehash to `2x` buckets when `size / buckets > 0.5`.",
+        "hint": "During `reHash()`, save the old bucket array, allocate double-sized empty buckets, and re-`put` every existing entry."
+      },
+      {
+        "title": "`hashCode()` & `equals()` Contract",
+        "difficulty": "Concept",
+        "prompt": "Explain what breaks in a `HashMap` if two objects are `equals() == true` but return different `hashCode()` values.",
+        "hint": "They land in different buckets, so `map.get(key)` won't find the entry even though an equal key exists."
+      }
+    ],
+    "58": [
+      {
+        "title": "Karp-Rabin Rolling Hash Substring Search",
+        "difficulty": "Medium",
+        "prompt": "Implement `search(String text, String pattern)` using Karp-Rabin polynomial rolling hash (`PRIME = 101`) to achieve `O(N + M)` average time.",
+        "hint": "Slide the window by subtracting `oldChar`, dividing by `PRIME`, and adding `newChar * PRIME^(m-1)`; verify exact `.equals()` on hash match to reject spurious hits."
+      }
+    ],
+    "59": [
+      {
+        "title": "Count Sort (Including Negatives)",
+        "difficulty": "Easy",
+        "prompt": "Implement Counting Sort in `O(N + K)` time, extending it to handle negative numbers by offsetting with `min`.",
+        "hint": "Allocate `freq` of size `max - min + 1` and index with `num - min`."
+      }
+    ],
+    "60": [
+      {
+        "title": "Radix Sort (Digit-by-Digit Counting Sort)",
+        "difficulty": "Medium",
+        "prompt": "Implement Radix Sort for non-negative integers sorting from least-significant digit (`exp = 1`) to most-significant digit (`max / exp > 0`).",
+        "hint": "The inner digit-counting sort MUST iterate backwards (`i = n - 1` down to `0`) when writing to `output[]` so equal digits preserve prior stability."
+      }
+    ],
+    "61": [
+      {
+        "title": "Huffman Coding Encoder & Decoder",
+        "difficulty": "Hard",
+        "prompt": "Build a `HuffmanCoder` class that counts character frequencies, builds a Huffman Tree using a Min-Heap, generates prefix-free bit codes, and encodes/decodes `\"abbccda\"`.",
+        "hint": "Repeatedly poll the 2 lowest-cost nodes from the `PriorityQueue`, merge them under a new parent with `cost = left.cost + right.cost`, and push back until 1 root remains."
+      }
+    ],
+    "62": [
+      {
+        "title": "Square Root Decomposition Range Sum & Update",
+        "difficulty": "Medium",
+        "prompt": "Precompute block sums of size `sqrt(N)` and implement `update(idx, val)` in `O(1)` and `query(l, r)` in `O(sqrt(N))`.",
+        "hint": "Sum partial left block (`l % sqrt != 0`), jump full blocks (`l += sqrt`), and sum partial right block."
+      }
+    ],
+    "63": [
+      {
+        "title": "Construct Binary Tree from Preorder & Inorder",
+        "difficulty": "Medium",
+        "prompt": "Given `preorder[]` and `inorder[]` with unique values, reconstruct the Binary Tree in `O(N)` time.",
+        "hint": "Store `inorder` value -> index in a `HashMap`, pick root sequentially from `preorder`, and split `inorder` into `[left, index - 1]` and `[index + 1, right]`.",
+        "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+        "urlLabel": "LeetCode 105 ↗"
+      }
+    ],
+    "64": [
+      {
+        "title": "Vertical Order Traversal of a Binary Tree",
+        "difficulty": "Hard",
+        "prompt": "Group nodes by column from left to right; within the same column sort top-to-bottom, and break `(row, col)` ties by node value ascending.",
+        "hint": "BFS/DFS tracking `(node, row, col)` into a `TreeMap<Integer, TreeMap<Integer, PriorityQueue<Integer>>>` (or sort tuples).",
+        "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+        "urlLabel": "LeetCode 987 ↗"
+      }
+    ],
+    "65": [
+      {
+        "title": "Word Ladder (Shortest Transformation BFS)",
+        "difficulty": "Hard",
+        "prompt": "Given `beginWord`, `endWord`, and `wordList`, find the shortest transformation sequence length changing 1 letter at a time using words from `wordList`.",
+        "hint": "Use BFS from `beginWord`; for each popped word, try replacing each position with `'a'..'z'`, pushing unvisited dictionary words and removing them from the `HashSet`.",
+        "url": "https://leetcode.com/problems/word-ladder/",
+        "urlLabel": "LeetCode 127 ↗"
+      }
+    ],
+    "66": [
+      {
+        "title": "Two Sum IV - Input is a BST",
+        "difficulty": "Easy",
+        "prompt": "Determine if there exist two elements in a BST whose sum equals `k`, first using a `HashSet`, then thinking through the `O(H)` two-pointer BST iterator approach.",
+        "hint": "With a `HashSet`, during DFS check if `set.contains(k - node.val)` before adding `node.val`.",
+        "url": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
+        "urlLabel": "LeetCode 653 ↗"
+      }
+    ],
+    "67": [
+      {
+        "title": "Kth Smallest Element in a BST",
+        "difficulty": "Medium",
+        "prompt": "Return the `k`-th smallest value in a BST in `O(H + k)` time using early-stopping inorder traversal.",
+        "hint": "Increment `count` when visiting `node` between `left` and `right`; return `node` immediately when `count == k`.",
+        "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+        "urlLabel": "LeetCode 230 ↗"
+      }
+    ],
+    "68": [
+      {
+        "title": "Convert Binary Tree to Doubly Linked List",
+        "difficulty": "Medium",
+        "prompt": "Convert a Binary Tree into an in-place Doubly Linked List in inorder sequence using `left` as `prev` and `right` as `next`.",
+        "hint": "Maintain `head` and `tail` pointers during inorder traversal: link `tail.right = node; node.left = tail; tail = node;`."
+      }
+    ],
+    "69": [
+      {
+        "title": "Recover Binary Search Tree (2 Swapped Nodes)",
+        "difficulty": "Medium",
+        "prompt": "Two nodes of a BST were swapped by mistake. Recover the tree without changing its structure.",
+        "hint": "During inorder traversal, track `prev`: the first violation sets `first = prev, second = curr`; a second violation updates `second = curr`. Swap `first.val` and `second.val` at the end.",
+        "url": "https://leetcode.com/problems/recover-binary-search-tree/",
+        "urlLabel": "LeetCode 99 ↗"
+      }
+    ]
+  }
+}
